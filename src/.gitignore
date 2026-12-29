@@ -1,0 +1,13 @@
+# CMake build directory
+build/
+
+# Visual Studio files
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.user
+
+# Compiled files
+*.exe
+*.obj
+*.pdb
